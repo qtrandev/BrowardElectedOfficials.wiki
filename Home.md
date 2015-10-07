@@ -1,4 +1,5 @@
 # Broward Elected Officials CartoDB Tutorial
+![Broward cities](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/broward_cities.png)
 
 ## Contents
 ##### 1. Creating a CartoDB account
