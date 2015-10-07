@@ -162,3 +162,5 @@
 
 * Let others view your map by clicking "Publish" at the top right of the screen. Choose to share a link or embedding it on a website.
 ![Publish map](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/publish_map.png)
+* You can also choose to export the map by clicking "Edit" then "Export layer"  
+![Export layer](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/export_layer.png)
