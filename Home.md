@@ -145,7 +145,8 @@
 * Click "Apply style" and see the map change colors based on the styles
 
 ### 8. Adding hover popup
-
+* Click the popup icon to open the infowindow menu, then click the "Hover" tab
+![infowindow menu](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/infowindow_hover.png)
 
 ### 9. Adding click popup
 
