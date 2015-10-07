@@ -28,7 +28,7 @@
 * Click on the "City Boundaries" link to download the zip file
 ![Broward GIS](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/broward_gis.png)
 * Alternatively, the zip file can be downloaded directly at http://gis.broward.org/GISData/Zipfiles/cities.zip or from [here](../blob/master/wiki/cities.zip).
-* The zip file contains shapefiles for the city boundaries. It doesn't have to be unzipped, but the contents in it are: ![Cities shapefiles contents](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cities_zip_contents.png)
+* The zip file contains [shapefiles](https://en.wikipedia.org/wiki/Shapefile) for the city boundaries. It doesn't have to be unzipped, but the contents in it are: ![Cities shapefiles contents](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cities_zip_contents.png)
 
 ### 3. Creating a new CartoDB map
 * On the CartoDB dashboard, click "New Map"
