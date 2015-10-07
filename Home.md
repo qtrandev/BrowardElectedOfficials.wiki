@@ -2,8 +2,8 @@
 ![Broward cities](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/broward_cities.png)
 
 ## Contents
-##### 1. Creating a CartoDB account
-##### 2. Downloading the data
+##### [1. Creating a CartoDB account](#1-creating-a-cartodb-account-1)
+##### [2. Downloading the data](#2-downloading-the-data)
 ##### 3. Creating a new CartoDB map
 ##### 4. Uploading the data
 ##### 5. Viewing the map
