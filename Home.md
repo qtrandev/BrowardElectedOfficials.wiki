@@ -53,6 +53,8 @@
 ### 6. Use default visualizations
 * Go back to the "Map View" and click the "wizards" menu
 ![Map view wizards](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/map_view_wizards.png)
+* Select "Category" from the options and "cityname" as the "Column"
+![Category wizard](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/wizards_category.png)
 
 ### 7. Changing the styles
 
