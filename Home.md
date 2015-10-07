@@ -33,7 +33,8 @@
 ### 3. Creating a new CartoDB map
 * On the CartoDB dashboard, click "New Map"
 ![CartoDB dashboard new map](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/dashboard_new_map.png)
-* 
+* Choose to "Connect dataset", then ensure "Data file" is selected, then click "Browse"
+![New map choose dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/new_map_dataset.png)
 
 ### 4. Uploading the data
 
