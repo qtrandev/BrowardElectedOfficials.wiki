@@ -61,6 +61,87 @@
 ### 7. Changing the styles
 * Click on the "CSS" icon to open the CartoCSS editor. As we can see, default styles have been created by the Category wizard based on the "cityname".
 ![CartoCSS editor](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cartocss_editor.png)
+* Replace the content with your own styles. For example, use the following styles. Note that '#cities' could be replaced by the actual dataset name if that is not the default 'cities' name.
+```css
+/** category visualization */
+
+#cities {
+   polygon-opacity: 0.7;
+   line-color: #FFF;
+   line-width: 0.5;
+   line-opacity: 1;
+}
+
+#cities[cityname="COUNTY REGIONAL FACILITY"] {
+   polygon-fill: #DDDDDD;
+}
+#cities[cityname="FORT LAUDERDALE"] {
+   polygon-fill: #b30000;
+}
+#cities[cityname="CORAL SPRINGS"] {
+   polygon-fill: #084081;
+}
+#cities[cityname="PLANTATION"] {
+   polygon-fill: #0868ac;
+}
+#cities[cityname="SUNRISE"] {
+   polygon-fill: #2b8cbe;
+}
+#cities[cityname="WESTON"] {
+   polygon-fill: #a8ddb5;
+}
+#cities[cityname="DANIA BEACH"] {
+   polygon-fill: #1F78B4;
+}
+#cities[cityname="DAVIE"] {
+   polygon-fill: #B2DF8A;
+}
+#cities[cityname="HOLLYWOOD"] {
+   polygon-fill: #33A02C;
+}
+#cities[cityname="NORTH LAUDERDALE"] {
+   polygon-fill: #FB9A99;
+}
+#cities[cityname="POMPANO BEACH"] {
+   polygon-fill: #4eb3d3;
+}
+#cities[cityname="COCONUT CREEK"] {
+   polygon-fill: #d7301f;
+}
+#cities[cityname="DEERFIELD BEACH"] {
+   polygon-fill: #00441b;
+}
+#cities[cityname="TAMARAC"] {
+   polygon-fill: #cc4c02;
+}
+#cities[cityname="MARGATE"] {
+   polygon-fill: #cb181d;
+}
+#cities[cityname="PARKLAND"] {
+   polygon-fill: #E31A1C;
+}
+#cities[cityname="OAKLAND PARK"] {
+   polygon-fill: #addd8e;
+}
+#cities[cityname="LAUDERHILL"] {
+   polygon-fill: #ffffcc;
+}
+#cities[cityname="PEMBROKE PINES"] {
+   polygon-fill: #FDBF6F;
+}
+#cities[cityname="SOUTHWEST RANCHES"] {
+   polygon-fill: #FF7F00;
+}
+#cities[cityname="TRIBAL LAND"] {
+   polygon-fill: #CAB2D6;
+}
+#cities[cityname="UNINCORPORATED"] {
+   polygon-fill: #6A3D9A;
+}
+#cities {
+   polygon-fill: #5CA2D1;
+}
+```
 
 ### 8. Adding hover popup
 
