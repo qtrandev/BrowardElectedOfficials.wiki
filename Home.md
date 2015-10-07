@@ -3,10 +3,10 @@
 
 ## Contents
 ##### [1. Creating a CartoDB account](#1-creating-a-cartodb-account-1)
-##### [2. Downloading the data](#2-downloading-the-data)
-##### 3. Creating a new CartoDB map
-##### 4. Uploading the data
-##### 5. Viewing the map
+##### [2. Downloading the data](#2-downloading-the-data-1)
+##### [3. Creating a new CartoDB map](#3-creating-a-new-cartodb-map-1)
+##### [4. Uploading the data](#4-uploading-the-data-1)
+##### [5. Viewing the map](#5-viewing-the-map-1)
 ##### 6. Use default visualizations
 ##### 7. Changing the styles
 ##### 8. Adding hover popup
