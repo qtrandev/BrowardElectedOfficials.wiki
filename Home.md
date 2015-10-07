@@ -31,7 +31,9 @@
 * The zip file contains shapefiles for the city boundaries. It doesn't have to be unzipped, but the contents in it are: ![Cities shapefiles contents](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cities_zip_contents.png)
 
 ### 3. Creating a new CartoDB map
-
+* On the CartoDB dashboard, click "New Map"
+![CartoDB dashboard new map](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/dashboard_new_map.png)
+* 
 
 ### 4. Uploading the data
 
