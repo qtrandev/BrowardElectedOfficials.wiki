@@ -147,6 +147,8 @@
 ### 8. Adding hover popup
 * Click the popup icon to open the infowindow menu, then click the "Hover" tab
 ![infowindow menu](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/infowindow_hover.png)
+* In the hover tab, click the cityname toggle button  
+![infowindow hover cityname](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/infowindow_hover_cityname.png)
 
 ### 9. Adding click popup
 
