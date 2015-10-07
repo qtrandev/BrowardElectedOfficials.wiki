@@ -153,6 +153,7 @@
 ![Hover mouse over map](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/map_mouse_hover.png)
 
 ### 9. Adding click popup
-
+* Click the popup icon and then the "Click" tab. Select the cityname and acreage toggle buttons. Drag the cityname item above acreage to determine the order those items are displayed in the popup.
+![infowindow click popup](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/infowindow_click_drag.png)
 
 ### 10. Finishing up
