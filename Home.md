@@ -7,8 +7,8 @@
 ##### [3. Creating a new CartoDB map](#3-creating-a-new-cartodb-map-1)
 ##### [4. Uploading the data](#4-uploading-the-data-1)
 ##### [5. Viewing the map](#5-viewing-the-map-1)
-##### 6. Use default visualizations
-##### 7. Changing the styles
+##### [6. Use default visualizations](#6-use-default-visualizations-1)
+##### [7. Changing the styles](#7-changing-the-styles-1)
 ##### 8. Adding hover popup
 ##### 9. Adding click popup
 ##### 10. Finishing up
