@@ -37,7 +37,8 @@
 ![New map choose dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/new_map_dataset.png)
 
 ### 4. Uploading the data
-
+* Select the zip file downloaded earlier
+![File chooser zip file](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/file_chooser.png)
 
 ### 5. Viewing the map
 
