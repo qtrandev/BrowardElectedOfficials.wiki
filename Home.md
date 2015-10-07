@@ -65,80 +65,80 @@
 ```css
 /** category visualization */
 
-#cities9999 {
+#cities {
    polygon-opacity: 0.7;
    line-color: #FFF;
    line-width: 0.5;
    line-opacity: 1;
 }
 
-#cities9999[cityname="COUNTY REGIONAL FACILITY"] {
+#cities[cityname="COUNTY REGIONAL FACILITY"] {
    polygon-fill: #DDDDDD;
 }
-#cities9999[cityname="FORT LAUDERDALE"] {
+#cities[cityname="FORT LAUDERDALE"] {
    polygon-fill: #b30000;
 }
-#cities9999[cityname="CORAL SPRINGS"] {
+#cities[cityname="CORAL SPRINGS"] {
    polygon-fill: #084081;
 }
-#cities9999[cityname="PLANTATION"] {
+#cities[cityname="PLANTATION"] {
    polygon-fill: #0868ac;
 }
-#cities9999[cityname="SUNRISE"] {
+#cities[cityname="SUNRISE"] {
    polygon-fill: #2b8cbe;
 }
-#cities9999[cityname="WESTON"] {
+#cities[cityname="WESTON"] {
    polygon-fill: #a8ddb5;
 }
-#cities9999[cityname="DANIA BEACH"] {
+#cities[cityname="DANIA BEACH"] {
    polygon-fill: #1F78B4;
 }
-#cities9999[cityname="DAVIE"] {
+#cities[cityname="DAVIE"] {
    polygon-fill: #B2DF8A;
 }
-#cities9999[cityname="HOLLYWOOD"] {
+#cities[cityname="HOLLYWOOD"] {
    polygon-fill: #33A02C;
 }
-#cities9999[cityname="NORTH LAUDERDALE"] {
+#cities[cityname="NORTH LAUDERDALE"] {
    polygon-fill: #FB9A99;
 }
-#cities9999[cityname="POMPANO BEACH"] {
+#cities[cityname="POMPANO BEACH"] {
    polygon-fill: #4eb3d3;
 }
-#cities9999[cityname="COCONUT CREEK"] {
+#cities[cityname="COCONUT CREEK"] {
    polygon-fill: #d7301f;
 }
-#cities9999[cityname="DEERFIELD BEACH"] {
+#cities[cityname="DEERFIELD BEACH"] {
    polygon-fill: #00441b;
 }
-#cities9999[cityname="TAMARAC"] {
+#cities[cityname="TAMARAC"] {
    polygon-fill: #cc4c02;
 }
-#cities9999[cityname="MARGATE"] {
+#cities[cityname="MARGATE"] {
    polygon-fill: #cb181d;
 }
-#cities9999[cityname="PARKLAND"] {
+#cities[cityname="PARKLAND"] {
    polygon-fill: #E31A1C;
 }
-#cities9999[cityname="OAKLAND PARK"] {
+#cities[cityname="OAKLAND PARK"] {
    polygon-fill: #addd8e;
 }
-#cities9999[cityname="LAUDERHILL"] {
+#cities[cityname="LAUDERHILL"] {
    polygon-fill: #ffffcc;
 }
-#cities9999[cityname="PEMBROKE PINES"] {
+#cities[cityname="PEMBROKE PINES"] {
    polygon-fill: #FDBF6F;
 }
-#cities9999[cityname="SOUTHWEST RANCHES"] {
+#cities[cityname="SOUTHWEST RANCHES"] {
    polygon-fill: #FF7F00;
 }
-#cities9999[cityname="TRIBAL LAND"] {
+#cities[cityname="TRIBAL LAND"] {
    polygon-fill: #CAB2D6;
 }
-#cities9999[cityname="UNINCORPORATED"] {
+#cities[cityname="UNINCORPORATED"] {
    polygon-fill: #6A3D9A;
 }
-#cities9999 {
+#cities {
    polygon-fill: #5CA2D1;
 }
 ```
