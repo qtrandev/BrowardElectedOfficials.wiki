@@ -9,9 +9,9 @@
 ##### [5. Viewing the map](#5-viewing-the-map-1)
 ##### [6. Use default visualizations](#6-use-default-visualizations-1)
 ##### [7. Changing the styles](#7-changing-the-styles-1)
-##### 8. Adding hover popup
-##### 9. Adding click popup
-##### 10. Finishing up
+##### [8. Adding hover popup](#8-adding-hover-popup-1)
+##### [9. Adding click popup](#9-adding-click-popup-1)
+##### [10. Finishing up](#10-finishing-up-1)
 
 ## Steps
 
