@@ -149,6 +149,8 @@
 ![infowindow menu](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/infowindow_hover.png)
 * In the hover tab, click the cityname toggle button  
 ![infowindow hover cityname](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/infowindow_hover_cityname.png)
+* Hover your mouse over any city on the map. The city name will display when you hover. You can enable any other column to display.
+![Hover mouse over map](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/map_mouse_hover.png)
 
 ### 9. Adding click popup
 
