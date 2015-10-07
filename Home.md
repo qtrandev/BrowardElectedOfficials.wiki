@@ -59,7 +59,8 @@
 ![Zoom out](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/zoom_out_category_map.png)
 
 ### 7. Changing the styles
-
+* Click on the "CSS" icon to open the CartoCSS editor. As we can see, default styles have been created by the Category wizard based on the "cityname".
+![CartoCSS editor](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cartocss_editor.png)
 
 ### 8. Adding hover popup
 
