@@ -19,6 +19,8 @@
 * Find and click the "Sign Up" button
 ![CartoDB Sign Up](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cartodb_signup.png)
 * The easiest option is to sign up with your Google account
+* Once you have signed in, you will see the dashboard without any created maps
+![CartoDB dashboard](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cartodb_signed_in.png)
 
 ### 2. Downloading the data
 ### 3. Creating a new CartoDB map
