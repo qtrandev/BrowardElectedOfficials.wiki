@@ -17,7 +17,7 @@
 ### 1. Creating a CartoDB account
 * Go to https://cartodb.com
 * Find and click the "Sign Up" button
-* ![CartoDB Sign Up](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cartodb_signup.png)
+![CartoDB Sign Up](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cartodb_signup.png)
 * The easiest option is to sign up with your Google account
 
 ### 2. Downloading the data
