@@ -39,6 +39,8 @@
 ### 4. Uploading the data
 * Select the zip file downloaded earlier
 ![File chooser zip file](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/file_chooser.png)
+* Click "Connect Dataset" to upload the zip file. It is optional to "Let CartoDB automatically guess the data type and content".
+![Connect dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/connect_dataset.png)
 
 ### 5. Viewing the map
 
