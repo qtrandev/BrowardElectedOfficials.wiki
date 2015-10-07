@@ -23,11 +23,31 @@
 ![CartoDB dashboard](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cartodb_signed_in.png)
 
 ### 2. Downloading the data
+* Go to http://gis.broward.org/GISData.htm
+* Click on the "City Boundaries" link to download the zip file
+![Broward GIS](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/broward_gis.png)
+* Alternatively, the zip file can be downloaded directly at http://gis.broward.org/GISData/Zipfiles/cities.zip or from [here](../blob/master/wiki/cities.zip).
+* The zip file contains shapefiles for the city boundaries. It doesn't have to be unzipped, but the contents in it are: ![Cities shapefiles contents](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cities_zip_contents.png)
+
 ### 3. Creating a new CartoDB map
+
+
 ### 4. Uploading the data
+
+
 ### 5. Viewing the map
+
+
 ### 6. Use default visualizations
+
+
 ### 7. Changing the styles
+
+
 ### 8. Adding hover popup
+
+
 ### 9. Adding click popup
+
+
 ### 10. Finishing up
