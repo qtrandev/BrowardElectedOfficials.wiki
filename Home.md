@@ -47,6 +47,8 @@
 ### 5. Viewing the map
 * Click on the map to view it. An initial map is shown.
 ![Initial map](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/initial_map.png)
+* Click on the "Data View" tab to see the raw data of each city
+![Data view](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/data_view.png)
 
 ### 6. Use default visualizations
 
