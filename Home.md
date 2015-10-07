@@ -164,3 +164,5 @@
 ![Publish map](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/publish_map.png)
 * You can also choose to export the map by clicking "Edit" then "Export layer"  
 ![Export layer](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/export_layer.png)
+* The map data can be exported to many other formats such as CSV and GeoJSON  
+![Export layer options](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/export_layer_options.png)
