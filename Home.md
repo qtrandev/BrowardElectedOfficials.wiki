@@ -142,6 +142,7 @@
    polygon-fill: #5CA2D1;
 }
 ```
+* Click "Apply style" and see the map change colors based on the styles
 
 ### 8. Adding hover popup
 
