@@ -61,7 +61,7 @@
 ### 7. Changing the styles
 * Click on the "CSS" icon to open the CartoCSS editor. As we can see, default styles have been created by the Category wizard based on the "cityname".
 ![CartoCSS editor](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/cartocss_editor.png)
-* Replace the content with your own styles. For example, use the following styles. Note that '#cities' could be replaced by the actual dataset name if that is not the default 'cities' name.
+* Replace the content with your own styles. For example, use the following styles. Note that '#cities9999' could be replaced by the actual dataset name if that is not the default 'cities' name.
 ```css
 /** category visualization */
 
