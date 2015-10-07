@@ -55,6 +55,8 @@
 ![Map view wizards](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/map_view_wizards.png)
 * Select "Category" from the options and "cityname" as the "Column"
 ![Category wizard](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/wizards_category.png)
+* Click on an empty area to hide the wizards menu then click to zoom out the map to show Broward county
+![Zoom out](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/zoom_out_category_map.png)
 
 ### 7. Changing the styles
 
