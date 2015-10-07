@@ -159,3 +159,6 @@
 ![Click map to display popup](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/map_click_popup.png)
 
 ### 10. Finishing up
+
+* Let others view your map by clicking "Publish" at the top right of the screen. Choose to share a link or embedding it on a website.
+![Publish map](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/publish_map.png)
