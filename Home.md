@@ -166,3 +166,8 @@
 ![Export layer](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/export_layer.png)
 * The map data can be exported to many other formats such as CSV and GeoJSON  
 ![Export layer options](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/export_layer_options.png)
+
+### Other Topics
+These topics are planned to be created:
+* Merging cities table with elected officials dataset: https://codeforftl.cartodb.com/tables/browardelectedofficials/public  
+* Displaying map on a website. Ex: (https://qtrandev.github.io/BrowardElectedOfficials)
