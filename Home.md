@@ -194,5 +194,15 @@
 * Replace the '...viz.json' link above with your copied link. Open the web page in a browser and you'll see the map.
 * For an example, look at https://qtrandev.github.io/BrowardElectedOfficials and view the source code.
 
-### These topics are planned to be created:
-* Merging cities table with elected officials dataset: https://codeforftl.cartodb.com/tables/browardelectedofficials/public  
+### Merging cities table with elected officials dataset
+* View all your datasets by clicking the top "Map" menu and selecting "Your datasets"  
+![View datasets](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/view_datasets.png)
+* Import the "Elected Officials" dataset by clicking "New Dataset" then pasting in the URL for the dataset such as https://raw.githubusercontent.com/qtrandev/BrowardElectedOfficials/master/ElectedOfficials.txt
+![New dataset from URL](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/new_dataset_from_url.png)
+* Click "Submit" then "Connect Dataset" to import.
+
+
+### Possible future topics:
+* Using custom CSS to embed images in popups
+* Creating custom points and polygons on a map
+* Advanced embedded of the map on web pages using CartoDB.js
