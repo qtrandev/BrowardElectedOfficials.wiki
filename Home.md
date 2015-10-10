@@ -210,6 +210,8 @@
 ![Merge with cityname columns](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_column_cityname.png)
 * Uncheck the "cityname" column on the "electedofficials" dataset since we don't want to duplicate the column in the merged dataset. Click "Merge Datasets" to merge.  
 ![Merge datasets](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_datasets_final.png)
+* A new dataset is created. You'll have to start all over to create a new map by clicking "Visualize". Choose to create a new map when prompted.  
+![Dataset created](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_dataset_created.png)
 
 ### Possible future topics:
 * Using custom CSS to embed images in popups
