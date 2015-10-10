@@ -218,4 +218,4 @@
 ### Possible future topics:
 * Using custom CSS to embed images in popups
 * Creating custom points and polygons on a map
-* Advanced embedded of the map on web pages using CartoDB.js
+* Advanced embed of the map on web pages using CartoDB.js
