@@ -208,6 +208,8 @@
 ![Merge column join](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_column_join.png)
 * Select to merge with the "electedofficials" dataset. Select "cityname" columns from both datasets and click "Next Step"  
 ![Merge with cityname columns](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_column_cityname.png)
+* Uncheck the "cityname" column on the "electedofficials" dataset since we don't want to duplicate the column in the merged dataset. Click "Merge Datasets" to merge.  
+![Merge datasets](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_datasets_final.png)
 
 ### Possible future topics:
 * Using custom CSS to embed images in popups
