@@ -204,6 +204,8 @@
 ![View imported dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/view_datasets_imported.png)
 * Click the "Edit" menu at the top right of the screen, then click "Merge with dataset..."  
 ![Merge dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_datasets.png)
+* Choose "Column join" since both datasets have matching "cityname" columns  
+![Merge column join](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_column_join.png)
 
 ### Possible future topics:
 * Using custom CSS to embed images in popups
