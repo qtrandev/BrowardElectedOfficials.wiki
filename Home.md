@@ -195,24 +195,24 @@
 * For an example, look at https://qtrandev.github.io/BrowardElectedOfficials and view the source code.
 
 ### Merging cities table with elected officials dataset
-* View all your datasets by clicking the top "Map" menu and selecting "Your datasets"  
+1. View all your datasets by clicking the top "Map" menu and selecting "Your datasets"  
 ![View datasets](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/view_datasets.png)
-* Import the "Elected Officials" dataset by clicking "New Dataset" then pasting in the URL for the dataset such as https://raw.githubusercontent.com/qtrandev/BrowardElectedOfficials/master/ElectedOfficials.txt  
+1. Import the "Elected Officials" dataset by clicking "New Dataset" then pasting in the URL for the dataset such as https://raw.githubusercontent.com/qtrandev/BrowardElectedOfficials/master/ElectedOfficials.txt  
 ![New dataset from URL](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/new_dataset_from_url.png)  
-* Click "Submit" then "Connect Dataset" to import. The "electedofficials" dataset now appears.
-* Click the original "cities" dataset you have been working with to begin the merge process  
+1. Click "Submit" then "Connect Dataset" to import. The "electedofficials" dataset now appears.
+1. Click the original "cities" dataset you have been working with to begin the merge process  
 ![View imported dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/view_datasets_imported.png)
-* Click the "Edit" menu at the top right of the screen, then click "Merge with dataset..."  
+1. Click the "Edit" menu at the top right of the screen, then click "Merge with dataset..."  
 ![Merge dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_datasets.png)
-* Choose "Column join" since both datasets have matching "cityname" columns  
+1. Choose "Column join" since both datasets have matching "cityname" columns  
 ![Merge column join](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_column_join.png)
-* Select to merge with the "electedofficials" dataset. Select "cityname" columns from both datasets and click "Next Step"  
+1. Select to merge with the "electedofficials" dataset. Select "cityname" columns from both datasets and click "Next Step"  
 ![Merge with cityname columns](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_column_cityname.png)
-* Uncheck the "cityname" column on the "electedofficials" dataset since we don't want to duplicate the column in the merged dataset. Click "Merge Datasets" to merge.  
+1. Uncheck the "cityname" column on the "electedofficials" dataset since we don't want to duplicate the column in the merged dataset. Click "Merge Datasets" to merge.  
 ![Merge datasets](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_datasets_final.png)
-* A new dataset is created. You'll have to start all over to create a new map by clicking "Visualize". Choose to create a new map when prompted.  
+1. A new dataset is created. You'll have to start all over to create a new map by clicking "Visualize". Choose to create a new map when prompted.  
 ![Dataset created](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_dataset_created.png)
-* You can style the new map like before. Note that the dataset has a new name so any CSS style code should use that name.  
+1. You can style the new map like before. Note that the dataset has a new name so any CSS style code should use that name.  
 ![New map styling](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_dataset_new_map_styling.png)
 
 ### Possible future topics:
