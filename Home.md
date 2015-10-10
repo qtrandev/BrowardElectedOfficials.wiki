@@ -172,7 +172,27 @@
 ### Displaying map on a website
 * Click "Publish" at the top right of the screen. Copy the link ending with viz.json.  
 ![Publish viz json link](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/publish_viz_json.png)
-* For an example, look at https://qtrandev.github.io/BrowardElectedOfficials and view the source code
+* Create a simple web page such as creating an index.html file in your GitHub repo then creating a 'gh-pages' branch. In the index.html file of the 'gh-pages' branch or your own web page, you should have the following content:  
+```html
+<html>
+<head>
+  <title>Broward Elected Officials</title>
+  <link rel="stylesheet" href="http://libs.cartocdn.com/cartodb.js/v3/themes/css/cartodb.css" />
+  <script src="http://libs.cartocdn.com/cartodb.js/v3/cartodb.js"></script>
+  <style>
+    html, body, #map {width:100%; height:100%; padding: 0; margin: 0;}
+  </style>
+</head>
+<body>
+  <div id='map'></div>
+  <script>
+    cartodb.createVis('map', 'https://codeforftl.cartodb.com/api/v2/viz/4b423d54-658a-11e5-9994-0ec6f7c8b2b9/viz.json');
+  </script>
+</body>
+</html>
+```
+* Replace the '...viz.json' link above with your copied link. Open the web page in a browser and you'll see the map.
+* For an example, look at https://qtrandev.github.io/BrowardElectedOfficials and view the source code.
 
-These topics are planned to be created:
+### These topics are planned to be created:
 * Merging cities table with elected officials dataset: https://codeforftl.cartodb.com/tables/browardelectedofficials/public  
