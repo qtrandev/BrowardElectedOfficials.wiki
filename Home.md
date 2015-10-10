@@ -167,7 +167,12 @@
 * The map data can be exported to many other formats such as CSV and GeoJSON  
 ![Export layer options](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/export_layer_options.png)
 
-### Other Topics
+## Other Topics
+
+### Displaying map on a website
+* Click "Publish" at the top right of the screen. Copy the link ending with viz.json.  
+![Publish viz json link](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/publish_viz_json.png)
+* For an example, look at https://qtrandev.github.io/BrowardElectedOfficials and view the source code
+
 These topics are planned to be created:
 * Merging cities table with elected officials dataset: https://codeforftl.cartodb.com/tables/browardelectedofficials/public  
-* Displaying map on a website. Ex: (https://qtrandev.github.io/BrowardElectedOfficials)
