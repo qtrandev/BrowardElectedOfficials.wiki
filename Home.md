@@ -212,6 +212,8 @@
 ![Merge datasets](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_datasets_final.png)
 * A new dataset is created. You'll have to start all over to create a new map by clicking "Visualize". Choose to create a new map when prompted.  
 ![Dataset created](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_dataset_created.png)
+* You can style the new map like before. Note that the dataset has a new name so any CSS style code should use that name.  
+![New map styling](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_dataset_new_map_styling.png)
 
 ### Possible future topics:
 * Using custom CSS to embed images in popups
