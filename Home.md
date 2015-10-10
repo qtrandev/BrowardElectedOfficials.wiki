@@ -197,10 +197,11 @@
 ### Merging cities table with elected officials dataset
 * View all your datasets by clicking the top "Map" menu and selecting "Your datasets"  
 ![View datasets](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/view_datasets.png)
-* Import the "Elected Officials" dataset by clicking "New Dataset" then pasting in the URL for the dataset such as https://raw.githubusercontent.com/qtrandev/BrowardElectedOfficials/master/ElectedOfficials.txt
-![New dataset from URL](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/new_dataset_from_url.png)
-* Click "Submit" then "Connect Dataset" to import.
-
+* Import the "Elected Officials" dataset by clicking "New Dataset" then pasting in the URL for the dataset such as https://raw.githubusercontent.com/qtrandev/BrowardElectedOfficials/master/ElectedOfficials.txt  
+![New dataset from URL](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/new_dataset_from_url.png)  
+* Click "Submit" then "Connect Dataset" to import. The "electedofficials" dataset now appears.
+* Click the original "cities" dataset you have been working with to begin the merge process  
+![View imported dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/view_datasets_imported.png)
 
 ### Possible future topics:
 * Using custom CSS to embed images in popups
