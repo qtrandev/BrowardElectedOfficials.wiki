@@ -202,6 +202,8 @@
 * Click "Submit" then "Connect Dataset" to import. The "electedofficials" dataset now appears.
 * Click the original "cities" dataset you have been working with to begin the merge process  
 ![View imported dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/view_datasets_imported.png)
+* Click the "Edit" menu at the top right of the screen, then click "Merge with dataset..."  
+![Merge dataset](https://github.com/qtrandev/BrowardElectedOfficials/blob/master/wiki/merge_datasets.png)
 
 ### Possible future topics:
 * Using custom CSS to embed images in popups
