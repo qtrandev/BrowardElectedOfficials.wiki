@@ -1,4 +1,7 @@
 # Broward Elected Officials CartoDB Tutorial
+
+### Future wiki updates are at https://github.com/CodeForFtL/BrowardElectedOfficials/wiki
+
 ![Broward cities](https://github.com/CodeForFtL/BrowardElectedOfficials/blob/master/wiki/broward_cities.png)
 
 ## Contents
